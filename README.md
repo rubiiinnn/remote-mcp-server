@@ -1,3 +1,4 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/rubiiinnn-remote-mcp-server-3mgeq2?v=60b601abb17f8569a5d4e8b0aff56575)](https://m8ven.ai/mcp/rubiiinnn-remote-mcp-server-3mgeq2?s=readme)
 # Remote MCP Server – Expense Tracker
 
 A remote **Model Context Protocol (MCP) server** that enables AI assistants to interact with an expense-tracking system through natural language.
